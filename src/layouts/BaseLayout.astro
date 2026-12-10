@@ -1,5 +1,6 @@
 ---
 import "~/styles/global.css";
+import Analytics from "~/components/Analytics.astro";
 import Seo from "~/components/Seo.astro";
 import IconSprite from "~/components/icons/IconSprite.astro";
 import Header from "~/components/Header.astro";
@@ -67,6 +68,7 @@ const { bodyClass, ...seo } = Astro.props;
     </script>
 
     <Seo {...seo} />
+    <Analytics />
   </head>
 
   <body class={bodyClass}>

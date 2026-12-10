@@ -21,7 +21,10 @@ export default defineConfig({
 
   compressHTML: true,
 
-  integrations: [sitemap(), partytown()],
+  integrations: [
+    sitemap(),
+    partytown({ config: { forward: ["dataLayer.push"] } }),
+  ],
 
   prefetch: {
     prefetchAll: true,
