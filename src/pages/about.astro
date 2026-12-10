@@ -13,19 +13,19 @@ import { graph, personSchema, breadcrumbSchema } from "~/lib/jsonld";
 const jsonLd = graph([
   personSchema(siteConfig),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "About", url: `${siteConfig.url}/about/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "O nas", url: `${siteConfig.url}/about/` },
   ]),
 ]);
 ---
 
 <PageLayout
-  title="About"
-  heading={`Fifteen years, and the same lesson keeps turning up.`}
-  eyebrow="About"
-  intro={`${siteConfig.author} is an independent art director and interface designer. Fewer clients, harder questions in week one, and a handover that does not quietly depend on one person.`}
-  description={`About ${siteConfig.author} — an independent art director and interface designer working with small product teams.`}
-  crumbs={[{ label: "About" }]}
+  title="O nas"
+  heading="Strony i sklepy, które mają przynosić klientów — nie tylko dobrze wyglądać."
+  eyebrow="O nas"
+  intro="Netcraft Studio to zespół z Rzeszowa projektujący strony internetowe, sklepy online i wizytówki Google dla małych i średnich firm. Każdy projekt zaczynamy od zrozumienia biznesu i klienta, nie od szablonu — dlatego nasze strony nie tylko wyglądają dobrze, ale realnie generują zapytania."
+  description={`${siteConfig.name} — agencja z Rzeszowa projektująca strony internetowe, sklepy online i wizytówki Google. Poznaj nasz zespół i sposób pracy.`}
+  crumbs={[{ label: "O nas" }]}
   jsonLd={jsonLd}
 >
   <About headingLevel="h2" id="background" />

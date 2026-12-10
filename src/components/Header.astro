@@ -48,13 +48,13 @@ function target(href: string, anchor?: string) {
     </nav>
 
     <Button href="/work/" variant="ink" class="hdr-cta">
-      See the work
+      Zobacz realizacje
     </Button>
 
     <button
       class="burger"
       id="burger"
-      aria-label="Open menu"
+      aria-label="Otwórz menu"
       aria-expanded="false"
       aria-controls="mnav"
     >
@@ -74,7 +74,7 @@ function target(href: string, anchor?: string) {
       })}
     </nav>
     <Button href="/contact/" variant="ink">
-      Send the brief
+      Napisz do nas
     </Button>
   </div>
 </header>
@@ -84,8 +84,8 @@ function target(href: string, anchor?: string) {
   const panel = document.getElementById("mnav");
 
   if (burger && panel) {
-    const OPEN_LABEL = "Open menu";
-    const CLOSE_LABEL = "Close menu";
+    const OPEN_LABEL = "Otwórz menu";
+    const CLOSE_LABEL = "Zamknij menu";
 
     const setIcon = (open: boolean) => {
       const use = burger.querySelector("use");

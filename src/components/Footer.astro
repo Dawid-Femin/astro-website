@@ -41,7 +41,7 @@ const year = new Date().getFullYear();
     </div>
 
     <nav aria-labelledby="ftr-explore">
-      <h2 id="ftr-explore">Explore</h2>
+      <h2 id="ftr-explore">Nawigacja</h2>
       <ul class="ftr-links">
         {footerNav.explore.map((l) => (
           <li>
@@ -52,7 +52,7 @@ const year = new Date().getFullYear();
     </nav>
 
     <nav aria-labelledby="ftr-services">
-      <h2 id="ftr-services">Services</h2>
+      <h2 id="ftr-services">Usługi</h2>
       <ul class="ftr-links">
         {services.map((s) => (
           <li>
@@ -63,7 +63,7 @@ const year = new Date().getFullYear();
     </nav>
 
     <div>
-      <h2>Get in touch</h2>
+      <h2>Kontakt</h2>
       <div class="ftr-cbox">
         <Icon name="mail" class="ic-sm" />
         <span>
@@ -89,10 +89,9 @@ const year = new Date().getFullYear();
 
   <div class="wrap ftr-bot">
     <p>
-      &copy; {year} {siteConfig.copyrightHolder} &mdash; an Astro portfolio
-      theme.
+      &copy; {year} {siteConfig.copyrightHolder}. Wszelkie prawa zastrzeżone.
     </p>
-    <nav aria-label="Legal">
+    <nav aria-label="Informacje prawne">
       {footerNav.legal.map((l) => (
         <a href={l.href}>{l.label}</a>
       ))}

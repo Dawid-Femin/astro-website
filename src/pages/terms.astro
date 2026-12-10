@@ -4,58 +4,59 @@ import siteConfig from "~/config/site";
 ---
 
 <PageLayout
-  title="Terms"
-  heading="Terms"
-  eyebrow="Legal"
-  intro="The ordinary terms that come with a portfolio site."
-  description={`Terms of use for ${siteConfig.name}.`}
-  crumbs={[{ label: "Terms" }]}
+  title="Regulamin"
+  heading="Regulamin"
+  eyebrow="Informacje prawne"
+  intro="Zasady korzystania ze strony."
+  description={`Regulamin korzystania ze strony ${siteConfig.name}.`}
+  crumbs={[{ label: "Regulamin" }]}
 >
   <section class="wrap sec" style="padding-top:0">
     <div class="prose rev">
-      <p class="form-note">
-        <strong>Template — replace before you publish.</strong> This page is a
-        starting point written for the demo site, not legal advice. Edit it in
-        <code>src/pages/terms.astro</code>.
+      <h2>Korzystanie ze strony</h2>
+      <p>
+        Ta strona prezentuje usługi, realizacje i treści {siteConfig.name}.
+        Możesz ją swobodnie przeglądać, udostępniać linki do niej i cytować jej
+        treści z podaniem źródła. Kopiowanie całych stron i publikowanie ich
+        jako własnych nie jest dozwolone.
       </p>
 
-      <h2>Using this site</h2>
+      <h2>Prezentowane realizacje</h2>
       <p>
-        This is a portfolio. You are welcome to read it, link to it and quote
-        from it with attribution. Republishing whole pages as your own is not
-        welcome.
+        Realizacje opisane w sekcji <a href="/work/">/work/</a> to projekty
+        zrealizowane dla klientów {siteConfig.name} — publikowane za ich zgodą.
+        Jeśli jesteś naszym klientem i wolisz, aby Twój projekt nie był
+        prezentowany publicznie, napisz do nas.
       </p>
 
-      <h2>The work shown here</h2>
+      <h2>Dokładność treści</h2>
       <p>
-        Case studies describe demo projects created for this theme. On a real
-        deployment, replace this paragraph with a note about which work is shown
-        with client permission and who holds the rights to it.
+        Treści na stronie (w tym ceny orientacyjne i terminy realizacji)
+        publikujemy w dobrej wierze, ale mogą się zmieniać. Nic na tej stronie
+        nie stanowi oferty handlowej w rozumieniu Kodeksu cywilnego — dokładny
+        zakres, cena i termin każdego projektu są ustalane indywidualnie i
+        potwierdzane pisemnie przed startem prac.
       </p>
 
-      <h2>Accuracy</h2>
+      <h2>Linki zewnętrzne</h2>
       <p>
-        Content is published in good faith and may go out of date. Nothing here
-        is a contractual offer; scope and price are agreed in writing before any
-        work starts.
+        Strona może zawierać linki do zewnętrznych serwisów (np. profili
+        klientów czy stron, które wdrożyliśmy). Nie mamy wpływu na ich treść i
+        nie odpowiadamy za nią.
       </p>
 
-      <h2>Links out</h2>
+      <h2>Odpowiedzialność</h2>
       <p>
-        External links are provided for convenience. The sites they point at are
-        not under this site's control and are not its responsibility.
+        Dokładamy starań, żeby strona działała bez przerw i błędów, ale nie
+        gwarantujemy tego w 100%. W zakresie dopuszczonym przez prawo nie
+        odpowiadamy za szkody wynikające z korzystania ze strony. Nic w tym
+        regulaminie nie ogranicza praw, które przysługują Ci jako konsumentowi
+        na podstawie obowiązującego prawa.
       </p>
 
-      <h2>Liability</h2>
+      <h2>Pytania</h2>
       <p>
-        The site is provided as is. To the extent the law allows, no liability
-        is accepted for loss arising from its use. Local consumer law may give
-        you rights that cannot be excluded, and nothing here limits those.
-      </p>
-
-      <h2>Questions</h2>
-      <p>
-        Send them to{" "}
+        Napisz do nas na{" "}
         <a href={`mailto:${siteConfig.contact.email}`}>
           {siteConfig.contact.email}
         </a>

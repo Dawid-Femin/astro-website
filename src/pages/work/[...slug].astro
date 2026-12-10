@@ -37,8 +37,8 @@ const d = project.data;
 const jsonLd = graph([
   personSchema(siteConfig),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "Work", url: `${siteConfig.url}/work/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "Realizacje", url: `${siteConfig.url}/work/` },
     { name: d.title, url: `${siteConfig.url}/work/${project.id}/` },
   ]),
 ]);
@@ -55,7 +55,7 @@ const jsonLd = graph([
     <section class="wrap phero">
       <div class="rev">
         <Breadcrumbs
-          items={[{ label: "Work", href: "/work/" }, { label: d.title }]}
+          items={[{ label: "Realizacje", href: "/work/" }, { label: d.title }]}
         />
         <p class="eyebrow">
           {d.category} &middot; {d.year}
@@ -104,18 +104,18 @@ const jsonLd = graph([
           )}
         </div>
 
-        <aside class="case-aside rev rev-d1" aria-label="Project details">
+        <aside class="case-aside rev rev-d1" aria-label="Szczegóły projektu">
           <div class="case-fact">
-            <b>Client</b>
+            <b>Klient</b>
             <p>{d.client}</p>
           </div>
           <div class="case-fact">
-            <b>Year</b>
+            <b>Rok</b>
             <p>{d.year}</p>
           </div>
           {d.services.length > 0 && (
             <div class="case-fact">
-              <b>Services</b>
+              <b>Usługi</b>
               <ul>
                 {d.services.map((s) => (
                   <li>{s}</li>
@@ -125,7 +125,7 @@ const jsonLd = graph([
           )}
           {d.technologies.length > 0 && (
             <div class="case-fact">
-              <b>Tools</b>
+              <b>Narzędzia</b>
               <div>
                 {d.technologies.map((t) => (
                   <span class="pill">{t}</span>
@@ -135,7 +135,7 @@ const jsonLd = graph([
           )}
           {d.externalUrl && (
             <Button href={d.externalUrl} variant="outline">
-              Visit the site
+              Zobacz stronę
             </Button>
           )}
         </aside>
@@ -143,12 +143,12 @@ const jsonLd = graph([
 
       <div class="nextprev">
         <a href={`/work/${next.id}/`}>
-          <b>Next project</b>
+          <b>Następny projekt</b>
           <span>{next.data.title}</span>
         </a>
         <a href="/work/">
-          <b>Everything else</b>
-          <span>All projects</span>
+          <b>Zobacz więcej</b>
+          <span>Wszystkie realizacje</span>
         </a>
       </div>
     </section>

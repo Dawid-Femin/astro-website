@@ -54,8 +54,8 @@ const jsonLd = graph([
     keywords: d.tags,
   }),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "Journal", url: `${siteConfig.url}/journal/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "Blog", url: `${siteConfig.url}/journal/` },
     { name: d.title, url },
   ]),
 ]);
@@ -74,7 +74,7 @@ const jsonLd = graph([
   <article class="wrap phero" style="padding-bottom:var(--sec)">
     <div class="article-head rev">
       <Breadcrumbs
-        items={[{ label: "Journal", href: "/journal/" }, { label: d.title }]}
+        items={[{ label: "Blog", href: "/journal/" }, { label: d.title }]}
       />
       <div class="post-meta">
         <em>{d.category}</em>
@@ -84,7 +84,7 @@ const jsonLd = graph([
       </div>
       <h1 class="d2">{d.title}</h1>
       <p class="lead">{d.description}</p>
-      <p class="mini muted">By {d.author}</p>
+      <p class="mini muted">Autor: {d.author}</p>
     </div>
 
     <div class="article-media rev rev-d1">
@@ -109,7 +109,7 @@ const jsonLd = graph([
         </div>
       )}
       <Button href={`/journal/${next.id}/`} variant="outline">
-        Next article
+        Następny artykuł
       </Button>
     </footer>
   </article>
@@ -121,7 +121,7 @@ const jsonLd = graph([
         id="related-h"
         style="margin-bottom:clamp(26px,3vw,42px)"
       >
-        Keep reading
+        Czytaj dalej
       </h2>
       <div class="posts">
         {related.map((p, i) => (

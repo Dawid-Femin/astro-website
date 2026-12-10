@@ -17,34 +17,34 @@ const categories = [...new Set(projects.map((p) => p.data.category))].sort();
 const jsonLd = graph([
   personSchema(siteConfig),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "Work", url: `${siteConfig.url}/work/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "Realizacje", url: `${siteConfig.url}/work/` },
   ]),
 ]);
 ---
 
 <PageLayout
-  title="Work"
-  heading="Six projects, six different arguments."
-  eyebrow="Selected work"
-  intro="Each of these started as a half-finished thing somebody was quietly worried about. The case studies say what was wrong, what changed, and what I would do differently."
-  description="Selected case studies in art direction, interface design, identity and design systems."
-  crumbs={[{ label: "Work" }]}
+  title="Realizacje"
+  heading="Projekty, z których jesteśmy dumni."
+  eyebrow="Wybrane realizacje"
+  intro="Strony, sklepy i wizytówki, które zaprojektowaliśmy i wdrożyliśmy dla realnych firm. Każde case study pokazuje, co było problemem, co zmieniliśmy i jaki efekt to dało."
+  description="Wybrane realizacje Netcraft Studio — strony internetowe, sklepy online i identyfikacja wizualna dla firm z różnych branż."
+  crumbs={[{ label: "Realizacje" }]}
   jsonLd={jsonLd}
 >
   <section class="wrap sec" style="padding-top:0" aria-labelledby="work-list-h">
     <h2 class="sr-only" id="work-list-h">
-      All projects
+      Wszystkie realizacje
     </h2>
 
     <div
       class="work-filters rev"
       role="group"
-      aria-label="Filter projects by discipline"
+      aria-label="Filtruj realizacje po kategorii"
       id="workFilters"
     >
       <button class="chip" type="button" data-filter="all" aria-pressed="true">
-        All
+        Wszystkie
       </button>
       {categories.map((category) => (
         <button
@@ -76,7 +76,7 @@ const jsonLd = graph([
 
     {projects.length === 0 && (
       <p class="empty">
-        No projects yet. Add one in <code>src/content/projects/</code>.
+        Brak realizacji. Dodaj jedną w <code>src/content/projects/</code>.
       </p>
     )}
   </section>
@@ -112,8 +112,8 @@ const jsonLd = graph([
       }
 
       if (status) {
-        const label = filter === "all" ? "all disciplines" : filter;
-        status.textContent = `${shown} ${shown === 1 ? "project" : "projects"} shown for ${label}.`;
+        const label = filter === "all" ? "wszystkich kategorii" : filter;
+        status.textContent = `Wyświetlono ${shown} ${shown === 1 ? "realizację" : "realizacji"} dla: ${label}.`;
       }
     });
   }
