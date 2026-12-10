@@ -4,10 +4,10 @@ import ContactForm from "~/components/ContactForm.astro";
 import Icon from "~/components/Icon.astro";
 import Faq from "~/components/home/Faq.astro";
 import siteConfig from "~/config/site";
-import { graph, personSchema, breadcrumbSchema } from "~/lib/jsonld";
+import { graph, localBusinessSchema, breadcrumbSchema } from "~/lib/jsonld";
 
 const jsonLd = graph([
-  personSchema(siteConfig),
+  localBusinessSchema(siteConfig),
   breadcrumbSchema([
     { name: "Strona główna", url: `${siteConfig.url}/` },
     { name: "Kontakt", url: `${siteConfig.url}/contact/` },

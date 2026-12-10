@@ -12,7 +12,7 @@ import {
   graph,
   blogPostingSchema,
   breadcrumbSchema,
-  personSchema,
+  localBusinessSchema,
 } from "~/lib/jsonld";
 
 export const getStaticPaths = (async () => {
@@ -42,7 +42,7 @@ const d = post.data;
 const url = `${siteConfig.url}/journal/${post.id}/`;
 
 const jsonLd = graph([
-  personSchema(siteConfig),
+  localBusinessSchema(siteConfig),
   blogPostingSchema(siteConfig, {
     title: d.title,
     description: d.description,

@@ -9,7 +9,7 @@ import Button from "~/components/Button.astro";
 import Cta from "~/components/home/Cta.astro";
 import siteConfig from "~/config/site";
 import { isVisible } from "~/lib/utils";
-import { graph, breadcrumbSchema, personSchema } from "~/lib/jsonld";
+import { graph, breadcrumbSchema, localBusinessSchema } from "~/lib/jsonld";
 
 export const getStaticPaths = (async () => {
   const projects = (await getCollection("projects"))
@@ -35,7 +35,7 @@ const { Content } = await render(project);
 const d = project.data;
 
 const jsonLd = graph([
-  personSchema(siteConfig),
+  localBusinessSchema(siteConfig),
   breadcrumbSchema([
     { name: "Strona główna", url: `${siteConfig.url}/` },
     { name: "Realizacje", url: `${siteConfig.url}/work/` },

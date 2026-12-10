@@ -8,9 +8,15 @@ import Testimonials from "~/components/home/Testimonials.astro";
 import StatsBand from "~/components/home/StatsBand.astro";
 import Cta from "~/components/home/Cta.astro";
 import siteConfig from "~/config/site";
-import { graph, personSchema, breadcrumbSchema } from "~/lib/jsonld";
+import {
+  graph,
+  localBusinessSchema,
+  personSchema,
+  breadcrumbSchema,
+} from "~/lib/jsonld";
 
 const jsonLd = graph([
+  localBusinessSchema(siteConfig),
   personSchema(siteConfig),
   breadcrumbSchema([
     { name: "Strona główna", url: `${siteConfig.url}/` },

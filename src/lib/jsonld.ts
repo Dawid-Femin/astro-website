@@ -10,6 +10,32 @@ import type { SiteConfig } from "~/types";
 
 type Json = Record<string, unknown>;
 
+/**
+ * The business itself. This is the primary entity referenced across the
+ * site — pages link to it as publisher/organizer instead of the Person
+ * node, which represents the founder specifically (used on /about).
+ */
+export function localBusinessSchema(site: SiteConfig): Json {
+  return {
+    "@type": "ProfessionalService",
+    "@id": `${site.url}/#business`,
+    name: site.name,
+    image: `${site.url}${site.ogImage}`,
+    url: `${site.url}/`,
+    telephone: site.contact.phoneHref,
+    email: site.contact.email,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: site.address.street,
+      postalCode: site.address.postalCode,
+      addressLocality: site.address.city,
+      addressCountry: site.address.country,
+    },
+    founder: { "@id": `${site.url}/#person` },
+    ...(site.social.length ? { sameAs: site.social.map((s) => s.href) } : {}),
+  };
+}
+
 export function personSchema(site: SiteConfig): Json {
   return {
     "@type": "Person",
@@ -18,6 +44,7 @@ export function personSchema(site: SiteConfig): Json {
     jobTitle: site.role,
     url: `${site.url}/`,
     email: `mailto:${site.contact.email}`,
+    worksFor: { "@id": `${site.url}/#business` },
     sameAs: site.social.map((s) => s.href),
   };
 }
@@ -30,7 +57,7 @@ export function websiteSchema(site: SiteConfig): Json {
     name: site.name,
     description: site.description,
     inLanguage: site.locale,
-    publisher: { "@id": `${site.url}/#person` },
+    publisher: { "@id": `${site.url}/#business` },
   };
 }
 
@@ -56,7 +83,7 @@ export function blogPostingSchema(
     datePublished: post.datePublished,
     dateModified: post.dateModified ?? post.datePublished,
     author: { "@type": "Person", name: post.author, url: `${site.url}/` },
-    publisher: { "@id": `${site.url}/#person` },
+    publisher: { "@id": `${site.url}/#business` },
     mainEntityOfPage: { "@type": "WebPage", "@id": post.url },
     inLanguage: site.locale,
     ...(post.keywords?.length ? { keywords: post.keywords.join(", ") } : {}),
