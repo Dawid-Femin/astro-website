@@ -70,7 +70,7 @@ export const about = {
 
 export const servicesHeading = {
   eyebrow: "Usługi",
-  title: "Pięć sposobów na to, żeby Twoja firma zaistniała w sieci.",
+  title: "Osiem sposobów na to, żeby Twoja firma zaistniała w sieci.",
   ctaLabel: "Zapytaj o wycenę",
   ctaHref: "/contact/",
 };

@@ -16,24 +16,24 @@ const services = (await getCollection("services"))
 const jsonLd = graph([
   personSchema(siteConfig),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "Services", url: `${siteConfig.url}/services/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "Usługi", url: `${siteConfig.url}/services/` },
   ]),
 ]);
 ---
 
 <PageLayout
-  title="Services"
-  heading="Six ways to put me to work."
-  eyebrow="Engagements"
-  intro="Fixed scope, fixed price, weekly demos. Each of these is a different size of commitment — the one-week review exists precisely so you do not have to start with the six-week one."
-  description="Art direction, interface design, design systems, identity, site build and one-week reviews."
-  crumbs={[{ label: "Services" }]}
+  title="Usługi"
+  heading="Osiem sposobów, żeby Twoja firma zaistniała w sieci."
+  eyebrow="Usługi"
+  intro="Stały zakres, stała cena, bez niespodzianek po drodze. Od prostej wizytówki po sklep internetowy i stałą opiekę SEO — każdą usługę wyceniamy indywidualnie pod Twój biznes."
+  description="Strony internetowe, sklepy online, SEO, wizytówki Google, identyfikacja wizualna i aplikacje webowe — zobacz pełną listę usług Netcraft Studio."
+  crumbs={[{ label: "Usługi" }]}
   jsonLd={jsonLd}
 >
   <section class="wrap sec" style="padding-top:0" aria-labelledby="svc-list-h">
     <h2 class="sr-only" id="svc-list-h">
-      All services
+      Wszystkie usługi
     </h2>
     <div class="svc">
       {services.map((service, i) => (

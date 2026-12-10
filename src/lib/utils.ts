@@ -21,8 +21,8 @@ export function canonicalUrl(url: URL, site: URL | undefined): string {
   return new URL(pathname, origin).href;
 }
 
-/** e.g. `22 Jul 2026` */
-export function formatDate(date: Date, locale = "en-GB"): string {
+/** e.g. `22 lip 2026` */
+export function formatDate(date: Date, locale = "pl-PL"): string {
   return new Intl.DateTimeFormat(locale, {
     day: "2-digit",
     month: "short",

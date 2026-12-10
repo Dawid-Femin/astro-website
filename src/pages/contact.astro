@@ -9,26 +9,26 @@ import { graph, personSchema, breadcrumbSchema } from "~/lib/jsonld";
 const jsonLd = graph([
   personSchema(siteConfig),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "Contact", url: `${siteConfig.url}/contact/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "Kontakt", url: `${siteConfig.url}/contact/` },
   ]),
 ]);
 ---
 
 <PageLayout
-  title="Contact"
-  heading="Tell me what deserves doing properly."
-  eyebrow="Contact"
-  intro="What is broken, who it is breaking for, and what happens if it stays that way. That is enough to come back with a scope and a number."
-  description={`Get in touch with ${siteConfig.author} about art direction, interface design, design systems or a one-week review.`}
-  crumbs={[{ label: "Contact" }]}
+  title="Kontakt"
+  heading="Powiedz nam, co ma zacząć działać."
+  eyebrow="Kontakt"
+  intro="Opisz czym się zajmujesz i co ma Ci dać nowa strona albo sklep. Tego wystarczy, żebyśmy wrócili z konkretnym zakresem i wyceną — zwykle w ciągu 24 godzin."
+  description={`Skontaktuj się z ${siteConfig.name} w sprawie strony internetowej, sklepu online, SEO lub wizytówki Google.`}
+  crumbs={[{ label: "Kontakt" }]}
   jsonLd={jsonLd}
 >
   <section class="wrap sec" style="padding-top:0" aria-labelledby="form-h">
     <div class="contact-grid">
       <div class="rev">
         <h2 class="d3" id="form-h" style="margin-bottom:24px">
-          Send the brief
+          Wyślij zapytanie
         </h2>
         <ContactForm />
       </div>
@@ -39,7 +39,7 @@ const jsonLd = graph([
             <Icon name="mail" />
           </i>
           <div>
-            <b>Email</b>
+            <b>E-mail</b>
             <span>{siteConfig.contact.email}</span>
           </div>
         </a>
@@ -48,7 +48,7 @@ const jsonLd = graph([
             <Icon name="phone" />
           </i>
           <div>
-            <b>Phone</b>
+            <b>Telefon</b>
             <span>{siteConfig.contact.phone}</span>
           </div>
         </a>
@@ -57,7 +57,7 @@ const jsonLd = graph([
             <Icon name="pin" />
           </i>
           <div>
-            <b>Where</b>
+            <b>Lokalizacja</b>
             <span>{siteConfig.contact.location}</span>
           </div>
         </div>
@@ -66,7 +66,7 @@ const jsonLd = graph([
             <Icon name="spark" />
           </i>
           <div>
-            <b>Availability</b>
+            <b>Dostępność</b>
             <span>{siteConfig.contact.availability}</span>
           </div>
         </div>

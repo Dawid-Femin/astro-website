@@ -11,10 +11,10 @@ interface Props {
 const { items } = Astro.props;
 ---
 
-<nav aria-label="Breadcrumb">
+<nav aria-label="Ścieżka nawigacji">
   <ol class="crumbs">
     <li>
-      <a href="/">Home</a>
+      <a href="/">Strona główna</a>
     </li>
     {items.map((item, i) =>
       item.href && i < items.length - 1 ? (

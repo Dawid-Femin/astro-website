@@ -14,24 +14,24 @@ const posts = (await getCollection("blog"))
 const jsonLd = graph([
   personSchema(siteConfig),
   breadcrumbSchema([
-    { name: "Home", url: `${siteConfig.url}/` },
-    { name: "Journal", url: `${siteConfig.url}/journal/` },
+    { name: "Strona główna", url: `${siteConfig.url}/` },
+    { name: "Blog", url: `${siteConfig.url}/journal/` },
   ]),
 ]);
 ---
 
 <PageLayout
-  title="Journal"
-  heading="Things I keep having to explain."
-  eyebrow="Notebook"
-  intro="Notes on interface design, design systems and running a practice — mostly written because I had explained the same thing for the fourth time."
-  description="Notes on interface design, design systems and running an independent design practice."
-  crumbs={[{ label: "Journal" }]}
+  title="Blog"
+  heading="Wiedza, którą warto mieć przed startem projektu."
+  eyebrow="Blog"
+  intro="Praktyczne teksty o stronach, sklepach internetowych i SEO — pisane po to, żeby odpowiedzieć na pytania, które najczęściej słyszymy od klientów."
+  description="Blog Netcraft Studio — praktyczne porady o stronach internetowych, sklepach online, SEO i marketingu lokalnym."
+  crumbs={[{ label: "Blog" }]}
   jsonLd={jsonLd}
 >
   <section class="wrap sec" style="padding-top:0" aria-labelledby="posts-h">
     <h2 class="sr-only" id="posts-h">
-      All articles
+      Wszystkie artykuły
     </h2>
     {posts.length > 0 ? (
       <div class="posts">
@@ -46,7 +46,7 @@ const jsonLd = graph([
       </div>
     ) : (
       <p class="empty">
-        No articles yet. Add one in <code>src/content/blog/</code>.
+        Brak artykułów. Dodaj jeden w <code>src/content/blog/</code>.
       </p>
     )}
   </section>

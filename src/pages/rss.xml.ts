@@ -10,7 +10,7 @@ export async function GET(context: APIContext) {
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
   return rss({
-    title: `${siteConfig.name} — Journal`,
+    title: `${siteConfig.name} — Blog`,
     description: siteConfig.description,
     site: context.site ?? siteConfig.url,
     trailingSlash: true,
