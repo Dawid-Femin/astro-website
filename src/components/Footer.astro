@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Icon from "./Icon.astro";
 import siteConfig from "~/config/site";
 import { footerNav } from "~/data/navigation";
@@ -17,11 +18,9 @@ const year = new Date().getFullYear();
   <div class="wrap ftr-top">
     <div>
       <a class="ftr-brand" href="/">
-        <img
-          src={siteConfig.logo.footer.src}
+        <Image
+          src={siteConfig.logo.footer}
           alt={`${siteConfig.name} — home`}
-          width={siteConfig.logo.footer.width}
-          height={siteConfig.logo.footer.height}
           loading="lazy"
           decoding="async"
         />

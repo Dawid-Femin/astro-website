@@ -53,21 +53,15 @@ export interface SocialLink {
   icon: IconName;
 }
 
-export interface LogoImage {
-  src: string;
-  width: number;
-  height: number;
-}
-
 export interface SiteConfig {
   /** Short brand name used in `<title>`, metadata and the logo's alt text. */
   name: string;
   /**
-   * Brand logos. `header` is drawn on the light header, `footer` on the dark
-   * footer, so they usually differ in colour. Give the files' real pixel
-   * dimensions — the CSS sets the display height and the ratio prevents shift.
+   * Brand logos, imported from `src/assets/images` and optimized via
+   * `astro:assets`. `header` is drawn on the light header, `footer` on the
+   * dark footer, so they usually differ in colour.
    */
-  logo: { header: LogoImage; footer: LogoImage };
+  logo: { header: ImageMetadata; footer: ImageMetadata };
   /** Full name of the person the portfolio belongs to. */
   author: string;
   /** Role line shown under the hero and used in structured data. */
@@ -126,7 +120,7 @@ export interface Testimonial {
   quote: string;
   name: string;
   role: string;
-  avatar: string;
+  avatar: ImageMetadata;
   avatarAlt: string;
   /** 1–5. */
   rating: number;

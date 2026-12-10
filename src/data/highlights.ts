@@ -1,3 +1,11 @@
+import heroPortrait from "~/assets/images/hero-portrait.webp";
+import avatar01 from "~/assets/images/avatar-01.webp";
+import avatar02 from "~/assets/images/avatar-02.webp";
+import avatar03 from "~/assets/images/avatar-03.webp";
+import collabTeam from "~/assets/images/collab-team.webp";
+import collabMeeting from "~/assets/images/collab-meeting.webp";
+import aboutStudio from "~/assets/images/about-studio.webp";
+
 export const hero = {
   greeting: "Cześć. Jestem",
   nameLines: ["Netcraft", "Studio"],
@@ -6,19 +14,13 @@ export const hero = {
   ctaLabel: "Porozmawiajmy",
   ctaHref: "/contact/",
   photo: {
-    src: "/images/hero-portrait.webp",
+    src: heroPortrait,
     alt: "Dawid Femin, założyciel Netcraft Studio",
-    width: 960,
-    height: 1210,
   },
   aside: {
     roleLine: ["Agencja kreatywna", "Strony · Sklepy · SEO"],
     title: ["Web", "Design"],
-    stack: [
-      "/images/avatar-02.webp",
-      "/images/avatar-01.webp",
-      "/images/avatar-03.webp",
-    ],
+    stack: [avatar02, avatar01, avatar03],
     stackBadge: "100%",
     kpi: "50+",
     kpiLabel: "zrealizowanych projektów",
@@ -35,16 +37,12 @@ export const collaborate = {
   ctaHref: "/contact/",
   images: [
     {
-      src: "/images/collab-team.webp",
+      src: collabTeam,
       alt: "Zespół omawiający projekt strony internetowej",
-      width: 760,
-      height: 760,
     },
     {
-      src: "/images/collab-meeting.webp",
+      src: collabMeeting,
       alt: "Spotkanie przy laptopie, omawianie projektu klienta",
-      width: 760,
-      height: 760,
     },
   ],
 };
@@ -59,10 +57,8 @@ export const about = {
     "Stała opieka i wsparcie po oddaniu projektu.",
   ],
   image: {
-    src: "/images/about-studio.webp",
+    src: aboutStudio,
     alt: "Praca nad projektem w Netcraft Studio",
-    width: 900,
-    height: 954,
   },
   badge: {
     value: "50+",

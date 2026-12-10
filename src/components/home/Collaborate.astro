@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Icon from "../Icon.astro";
 import Button from "../Button.astro";
 import siteConfig from "~/config/site";
@@ -11,11 +12,9 @@ import { collaborate } from "~/data/highlights";
       <div class="mocks">
         {collaborate.images.map((image, i) => (
           <div class:list={["mock", i === 0 ? "mock-a" : "mock-b"]}>
-            <img
+            <Image
               src={image.src}
               alt={image.alt}
-              width={image.width}
-              height={image.height}
               loading="lazy"
               decoding="async"
             />

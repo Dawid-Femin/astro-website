@@ -1,5 +1,6 @@
 ---
 import type { GetStaticPaths } from "astro";
+import { Image } from "astro:assets";
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import Breadcrumbs from "~/components/Breadcrumbs.astro";
@@ -47,7 +48,7 @@ const jsonLd = graph([
   title={d.title}
   description={d.description}
   image={d.image?.src}
-  imageAlt={d.image?.alt}
+  imageAlt={d.imageAlt}
   jsonLd={jsonLd}
 >
   <article>
@@ -74,11 +75,9 @@ const jsonLd = graph([
     <section class="wrap" style="padding-bottom:var(--sec)">
       <div class="case-media rev">
         {d.image ? (
-          <img
-            src={d.image.src}
-            alt={d.image.alt}
-            width={d.image.width}
-            height={d.image.height}
+          <Image
+            src={d.image}
+            alt={d.imageAlt ?? ""}
             fetchpriority="high"
             decoding="async"
           />

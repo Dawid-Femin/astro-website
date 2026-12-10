@@ -7,11 +7,8 @@ readingTime: 6 min read
 author: Robin Vale
 tags: ["empty states", "onboarding", "product design"]
 featured: true
-image:
-  src: /images/journal-01.webp
-  alt: An open notebook with blank ruled pages beside a cup of coffee
-  width: 800
-  height: 550
+image: ../../assets/images/journal-01.webp
+imageAlt: An open notebook with blank ruled pages beside a cup of coffee
 ---
 
 Every product demo shows the dashboard full. Forty rows, three charts, a healthy green
