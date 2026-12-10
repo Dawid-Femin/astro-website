@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Icon from "../Icon.astro";
 import { formatDate, isoDate } from "~/lib/utils";
 import type { CollectionEntry } from "astro:content";
@@ -23,11 +24,9 @@ const href = `/journal/${post.id}/`;
 
 <article class:list={["post", className]}>
   <a class="post-media" href={href} tabindex="-1" aria-hidden="true">
-    <img
-      src={image.src}
+    <Image
+      src={image}
       alt=""
-      width={image.width}
-      height={image.height}
       loading={eager ? "eager" : "lazy"}
       decoding="async"
     />

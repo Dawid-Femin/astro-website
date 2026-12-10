@@ -6,11 +6,8 @@ category: Practice
 readingTime: 6 min read
 author: Robin Vale
 tags: ["handover", "documentation", "design systems"]
-image:
-  src: /images/reel-poster.webp
-  alt: Two people reviewing notes and sketches at a studio table
-  width: 800
-  height: 550
+image: ../../assets/images/reel-poster.webp
+imageAlt: Two people reviewing notes and sketches at a studio table
 ---
 
 A launch is a poor test of design work. Everything is fresh, the designer is still

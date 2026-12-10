@@ -5,11 +5,8 @@ year: "2026"
 category: Product
 excerpt: Rebuilt first-run — setup completion up 44%
 description: A first-run rebuild for a developer console, drawn from support tickets rather than a competitor teardown.
-image:
-  src: /images/project-console.webp
-  alt: A desk with a desktop display, laptop and tablet all showing the same interface layout
-  width: 900
-  height: 675
+image: ../../assets/images/project-console.webp
+imageAlt: A desk with a desktop display, laptop and tablet all showing the same interface layout
 services: ["Product discovery", "Interface design", "Design system"]
 technologies: ["Figma", "Design tokens", "Storybook"]
 results:

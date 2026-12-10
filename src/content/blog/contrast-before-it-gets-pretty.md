@@ -6,11 +6,8 @@ category: Systems
 readingTime: 5 min read
 author: Robin Vale
 tags: ["accessibility", "colour", "design systems"]
-image:
-  src: /images/project-print.webp
-  alt: An open printed brochure lying on a wooden surface beside a notebook
-  width: 800
-  height: 550
+image: ../../assets/images/project-print.webp
+imageAlt: An open printed brochure lying on a wooden surface beside a notebook
 ---
 
 The usual sequence is: choose a palette, fall in love with it, build the interface, run an

@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Icon from "../Icon.astro";
 import Button from "../Button.astro";
 import Signature from "../art/Signature.astro";
@@ -17,11 +18,9 @@ const { headingLevel: Heading = "h2", id = "about" } = Astro.props;
 <section class="wrap sec" id={id} aria-labelledby="about-h">
   <div class="about-grid">
     <div class="about-img rev">
-      <img
+      <Image
         src={about.image.src}
         alt={about.image.alt}
-        width={about.image.width}
-        height={about.image.height}
         loading="lazy"
         decoding="async"
       />

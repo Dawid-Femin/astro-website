@@ -6,11 +6,8 @@ category: Product
 readingTime: 7 min read
 author: Robin Vale
 tags: ["interface design", "edge cases", "specification"]
-image:
-  src: /images/project-site.webp
-  alt: A laptop and open notebook on a wooden desk, photographed from above
-  width: 800
-  height: 550
+image: ../../assets/images/project-site.webp
+imageAlt: A laptop and open notebook on a wooden desk, photographed from above
 ---
 
 Ask a designer for their work and you get the happy path. Ask a support team what users

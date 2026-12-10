@@ -5,11 +5,8 @@ year: "2024"
 category: Brand
 excerpt: A print system that held through five product launches
 description: A modular packaging system built so new products could launch without a designer redrawing the layout.
-image:
-  src: /images/project-print.webp
-  alt: An open printed brochure lying on a wooden surface beside a notebook
-  width: 900
-  height: 675
+image: ../../assets/images/project-print.webp
+imageAlt: An open printed brochure lying on a wooden surface beside a notebook
 services: ["Art direction", "Packaging system", "Print specification"]
 technologies: ["Grid system", "Spot colour", "Print-ready templates"]
 results:

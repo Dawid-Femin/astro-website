@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Icon from "../Icon.astro";
 import Artwork from "../art/Artwork.astro";
 import type { CollectionEntry } from "astro:content";
@@ -11,7 +12,8 @@ interface Props {
 }
 
 const { project, eager = false, class: className } = Astro.props;
-const { title, excerpt, year, category, image, artwork } = project.data;
+const { title, excerpt, year, category, image, imageAlt, artwork } =
+  project.data;
 ---
 
 <a
@@ -22,11 +24,9 @@ const { title, excerpt, year, category, image, artwork } = project.data;
   <div class="work-media">
     <span class="work-year">{year}</span>
     {image ? (
-      <img
-        src={image.src}
-        alt={image.alt}
-        width={image.width}
-        height={image.height}
+      <Image
+        src={image}
+        alt={imageAlt ?? ""}
         loading={eager ? "eager" : "lazy"}
         decoding="async"
       />

@@ -1,11 +1,13 @@
+import headerLogo from "~/assets/images/header-logo.webp";
+import footerLogo from "~/assets/images/footer-logo.webp";
 import type { SiteConfig } from "~/types";
 
 export const siteConfig: SiteConfig = {
   name: "Netcraft Studio",
 
   logo: {
-    header: { src: "/images/header-logo.webp", width: 164, height: 58 },
-    footer: { src: "/images/footer-logo.webp", width: 164, height: 58 },
+    header: headerLogo,
+    footer: footerLogo,
   },
 
   author: "Dawid Femin",

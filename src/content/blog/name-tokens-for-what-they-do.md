@@ -7,11 +7,8 @@ readingTime: 9 min read
 author: Robin Vale
 tags: ["design systems", "design tokens", "naming"]
 featured: true
-image:
-  src: /images/journal-02.webp
-  alt: A laptop, notebook and espresso cup on a wooden table seen from above
-  width: 800
-  height: 550
+image: ../../assets/images/journal-02.webp
+imageAlt: A laptop, notebook and espresso cup on a wooden table seen from above
 ---
 
 There is a moment in every design system's life when the brand changes and somebody has

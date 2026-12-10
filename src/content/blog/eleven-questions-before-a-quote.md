@@ -7,11 +7,8 @@ readingTime: 5 min read
 author: Robin Vale
 tags: ["freelancing", "scoping", "client work"]
 featured: true
-image:
-  src: /images/journal-03.webp
-  alt: A small team in discussion around a table in a bright office
-  width: 800
-  height: 550
+image: ../../assets/images/journal-03.webp
+imageAlt: A small team in discussion around a table in a bright office
 ---
 
 Scope creep has a reputation as something that happens in month three. It does not. It

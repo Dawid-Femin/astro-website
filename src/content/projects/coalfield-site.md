@@ -5,11 +5,8 @@ year: "2025"
 category: Web
 excerpt: A marketing site rebuild the marketing team runs alone
 description: A component-driven marketing site rebuild that moved page edits out of the engineering backlog.
-image:
-  src: /images/project-site.webp
-  alt: A laptop, open notebook and coffee cup arranged on a wooden desk
-  width: 900
-  height: 675
+image: ../../assets/images/project-site.webp
+imageAlt: A laptop, open notebook and coffee cup arranged on a wooden desk
 services: ["Art direction", "Front-end templates", "Content model"]
 technologies: ["Astro", "Design tokens", "Markdown content"]
 results:

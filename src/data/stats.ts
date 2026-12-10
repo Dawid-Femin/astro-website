@@ -1,3 +1,4 @@
+import reelPoster from "~/assets/images/reel-poster.webp";
 import type { Stat } from "~/types";
 
 export const stats: Stat[] = [
@@ -12,10 +13,8 @@ export const statsHeading = {
 };
 
 export const reel = {
-  image: "/images/reel-poster.webp",
+  image: reelPoster,
   alt: "Praca nad projektem w Netcraft Studio",
-  width: 1000,
-  height: 625,
   embedUrl: "",
   label: "Zobacz naszą prezentację",
 };
