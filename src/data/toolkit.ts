@@ -43,12 +43,6 @@ export const toolkit: ToolkitItem[] = [
     detail:
       "Figma jako środowisko projektowe — pliki które oddajemy, zostają u Ciebie.",
   },
-  {
-    icon: "motion",
-    title: "Animacje",
-    detail:
-      "Subtelne przejścia z sensem, z respektem dla prefers-reduced-motion.",
-  },
 ];
 
 export const toolkitHeading = {
