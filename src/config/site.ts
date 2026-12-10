@@ -1,38 +1,38 @@
-import type { SiteConfig } from '~/types';
+import type { SiteConfig } from "~/types";
 
 export const siteConfig: SiteConfig = {
-  name: 'Netcraft Studio',
+  name: "Netcraft Studio",
 
   logo: {
-    header: { src: '/images/header-logo.webp', width: 164, height: 58 },
-    footer: { src: '/images/footer-logo.webp', width: 164, height: 58 },
+    header: { src: "/images/header-logo.webp", width: 164, height: 58 },
+    footer: { src: "/images/footer-logo.webp", width: 164, height: 58 },
   },
 
-  author: 'Dawid Femin',
-  role: 'Strony internetowe, sklepy, SEO',
-  title: 'Netcraft Studio — Strony internetowe, sklepy i SEO',
+  author: "Dawid Femin",
+  role: "Strony internetowe, sklepy, SEO",
+  title: "Netcraft Studio — Strony internetowe, sklepy i SEO",
   description:
-    'Netcraft Studio to agencja kreatywna tworząca strony internetowe, sklepy online i wizytówki Google. Pomagamy firmom zaistnieć w sieci i przyciągać klientów.',
-  url: import.meta.env.SITE ?? 'https://netcraftstudio.com',
-  ogImage: '/og-default.png',
-  locale: 'pl',
-  themeColor: '#c8f14d',
+    "Netcraft Studio to agencja kreatywna tworząca strony internetowe, sklepy online i wizytówki Google. Pomagamy firmom zaistnieć w sieci i przyciągać klientów.",
+  url: import.meta.env.SITE ?? "https://netcraftstudio.com",
+  ogImage: "/og-default.png",
+  locale: "pl",
+  themeColor: "#c8f14d",
 
   contact: {
-    email: 'contact@netcraftstudio.com',
-    phone: '+48 732 010 805',
-    phoneHref: '+48732010805',
-    location: 'Rzeszów, Polska — działamy globalnie',
-    availability: 'Przyjmujemy nowe projekty',
-    formEndpoint: '',
+    email: "contact@netcraftstudio.com",
+    phone: "+48 732 010 805",
+    phoneHref: "+48732010805",
+    location: "Rzeszów, Polska — działamy globalnie",
+    availability: "Przyjmujemy nowe projekty",
+    formEndpoint: "",
   },
 
   social: [],
 
   about:
-    'Tworzymy strony internetowe, sklepy i wizytówki Google, które pracują na Twój biznes — nie tylko wyglądają dobrze, ale też są widoczne w wyszukiwarce i konwertują odwiedzających w klientów.',
+    "Tworzymy strony internetowe, sklepy i wizytówki Google, które pracują na Twój biznes — nie tylko wyglądają dobrze, ale też są widoczne w wyszukiwarce i konwertują odwiedzających w klientów.",
 
-  copyrightHolder: 'Netcraft Studio',
+  copyrightHolder: "Netcraft Studio",
 };
 
 export default siteConfig;

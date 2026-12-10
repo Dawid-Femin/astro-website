@@ -4,7 +4,7 @@ icon: chart
 number: S/03
 excerpt: Pojawiaj się w Google gdy klienci szukają tego co oferujesz — zanim znajdą konkurencję.
 description: Pozycjonowanie stron internetowych i sklepów w Google. Audyty SEO, optymalizacja techniczna, budowanie treści i link building.
-tags: ['Audyt', 'Optymalizacja', 'Content']
+tags: ["Audyt", "Optymalizacja", "Content"]
 features:
   - Audyt SEO — diagnoza co blokuje widoczność w Google
   - Optymalizacja techniczna strony pod algorytmy Google

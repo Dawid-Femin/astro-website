@@ -1,4 +1,4 @@
-import type { SiteConfig } from '~/types';
+import type { SiteConfig } from "~/types";
 
 /**
  * Structured data builders.
@@ -12,8 +12,8 @@ type Json = Record<string, unknown>;
 
 export function personSchema(site: SiteConfig): Json {
   return {
-    '@type': 'Person',
-    '@id': `${site.url}/#person`,
+    "@type": "Person",
+    "@id": `${site.url}/#person`,
     name: site.author,
     jobTitle: site.role,
     url: `${site.url}/`,
@@ -24,13 +24,13 @@ export function personSchema(site: SiteConfig): Json {
 
 export function websiteSchema(site: SiteConfig): Json {
   return {
-    '@type': 'WebSite',
-    '@id': `${site.url}/#website`,
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
     url: `${site.url}/`,
     name: site.name,
     description: site.description,
     inLanguage: site.locale,
-    publisher: { '@id': `${site.url}/#person` },
+    publisher: { "@id": `${site.url}/#person` },
   };
 }
 
@@ -45,29 +45,29 @@ export function blogPostingSchema(
     dateModified?: string;
     author: string;
     keywords?: string[];
-  }
+  },
 ): Json {
   return {
-    '@type': 'BlogPosting',
+    "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
     url: post.url,
     image: post.image,
     datePublished: post.datePublished,
     dateModified: post.dateModified ?? post.datePublished,
-    author: { '@type': 'Person', name: post.author, url: `${site.url}/` },
-    publisher: { '@id': `${site.url}/#person` },
-    mainEntityOfPage: { '@type': 'WebPage', '@id': post.url },
+    author: { "@type": "Person", name: post.author, url: `${site.url}/` },
+    publisher: { "@id": `${site.url}/#person` },
+    mainEntityOfPage: { "@type": "WebPage", "@id": post.url },
     inLanguage: site.locale,
-    ...(post.keywords?.length ? { keywords: post.keywords.join(', ') } : {}),
+    ...(post.keywords?.length ? { keywords: post.keywords.join(", ") } : {}),
   };
 }
 
 export function breadcrumbSchema(items: { name: string; url: string }[]): Json {
   return {
-    '@type': 'BreadcrumbList',
+    "@type": "BreadcrumbList",
     itemListElement: items.map((item, i) => ({
-      '@type': 'ListItem',
+      "@type": "ListItem",
       position: i + 1,
       name: item.name,
       item: item.url,
@@ -77,5 +77,5 @@ export function breadcrumbSchema(items: { name: string; url: string }[]): Json {
 
 /** Wraps one or more schema objects in a single `@graph` document. */
 export function graph(nodes: Json[]): string {
-  return JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes });
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": nodes });
 }

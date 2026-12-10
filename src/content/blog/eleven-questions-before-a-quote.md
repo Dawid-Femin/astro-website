@@ -5,7 +5,7 @@ pubDate: 2026-04-28
 category: Practice
 readingTime: 5 min read
 author: Robin Vale
-tags: ['freelancing', 'scoping', 'client work']
+tags: ["freelancing", "scoping", "client work"]
 featured: true
 image:
   src: /images/journal-03.webp

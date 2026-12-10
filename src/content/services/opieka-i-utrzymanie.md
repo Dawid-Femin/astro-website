@@ -4,7 +4,7 @@ icon: pen
 number: S/05
 excerpt: Twoja strona zawsze aktualna, bezpieczna i działająca — bez angażowania Twojego czasu.
 description: Miesięczna opieka nad stroną lub sklepem internetowym. Aktualizacje, backupy, drobne zmiany treści i monitoring dostępności.
-tags: ['Aktualizacje', 'Backup', 'Monitoring']
+tags: ["Aktualizacje", "Backup", "Monitoring"]
 features:
   - Regularne aktualizacje CMS, wtyczek i motywów
   - Codzienny backup — kopia zapasowa na wypadek awarii

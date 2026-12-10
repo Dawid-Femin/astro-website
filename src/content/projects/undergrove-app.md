@@ -1,19 +1,19 @@
 ---
 title: Undergrove app
 client: Undergrove
-year: '2023'
+year: "2023"
 category: Web
 excerpt: Checkout cut from eleven taps down to five
 description: A mobile checkout redesign that removed six steps by deleting decisions rather than restyling them.
 artwork: app-screens
-services: ['Flow design', 'Interface design', 'Accessibility audit']
-technologies: ['Figma', 'Prototype testing', 'WCAG 2.2 AA']
+services: ["Flow design", "Interface design", "Accessibility audit"]
+technologies: ["Figma", "Prototype testing", "WCAG 2.2 AA"]
 results:
-  - value: '11 → 5'
+  - value: "11 → 5"
     label: Taps to complete a purchase
-  - value: '+27%'
+  - value: "+27%"
     label: Checkout completion on mobile
-  - value: 'AA'
+  - value: "AA"
     label: WCAG 2.2 audit passed at handover
 featured: true
 order: 6

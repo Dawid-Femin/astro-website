@@ -5,7 +5,7 @@ pubDate: 2026-07-22
 category: Product
 readingTime: 6 min read
 author: Robin Vale
-tags: ['empty states', 'onboarding', 'product design']
+tags: ["empty states", "onboarding", "product design"]
 featured: true
 image:
   src: /images/journal-01.webp

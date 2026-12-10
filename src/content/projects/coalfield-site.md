@@ -1,7 +1,7 @@
 ---
 title: Coalfield site
 client: Coalfield
-year: '2025'
+year: "2025"
 category: Web
 excerpt: A marketing site rebuild the marketing team runs alone
 description: A component-driven marketing site rebuild that moved page edits out of the engineering backlog.
@@ -10,14 +10,14 @@ image:
   alt: A laptop, open notebook and coffee cup arranged on a wooden desk
   width: 900
   height: 675
-services: ['Art direction', 'Front-end templates', 'Content model']
-technologies: ['Astro', 'Design tokens', 'Markdown content']
+services: ["Art direction", "Front-end templates", "Content model"]
+technologies: ["Astro", "Design tokens", "Markdown content"]
 results:
-  - value: '8 days'
+  - value: "8 days"
     label: For two engineers to build the whole site
-  - value: '0'
+  - value: "0"
     label: Engineering tickets for a copy change
-  - value: '98'
+  - value: "98"
     label: Lighthouse performance on the templates
 featured: true
 order: 3

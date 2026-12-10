@@ -4,7 +4,7 @@ icon: spark
 number: S/07
 excerpt: Logo, kolory i typografia spójne na stronie, wizytówce i materiałach drukowanych.
 description: Projektowanie logo i identyfikacji wizualnej dla firm — znak, paleta kolorów, typografia i podstawowe materiały brandingowe.
-tags: ['Logo', 'Branding', 'Projekt']
+tags: ["Logo", "Branding", "Projekt"]
 features:
   - Projekt logo w kilku wariantach — poziomy, pionowy, ikona
   - Paleta kolorów z kodami HEX, RGB i CMYK

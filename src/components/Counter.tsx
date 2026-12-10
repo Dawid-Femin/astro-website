@@ -5,19 +5,15 @@ export default function Counter() {
 
   return (
     <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
-      <button
-        onClick={() => setCount((c) => c - 1)}
-        style={btnStyle}
-      >
+      <button onClick={() => setCount((c) => c - 1)} style={btnStyle}>
         −
       </button>
-      <span style={{ fontSize: "1.5rem", minWidth: "2rem", textAlign: "center" }}>
+      <span
+        style={{ fontSize: "1.5rem", minWidth: "2rem", textAlign: "center" }}
+      >
         {count}
       </span>
-      <button
-        onClick={() => setCount((c) => c + 1)}
-        style={btnStyle}
-      >
+      <button onClick={() => setCount((c) => c + 1)} style={btnStyle}>
         +
       </button>
       {count !== 0 && (

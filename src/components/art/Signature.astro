@@ -1,7 +1,11 @@
 ---
 /** Hand-drawn signature mark. Replace the paths with your own if you like. */
-interface Props { label?: string; class?: string }
-const { label = 'Handwritten signature', class: className = 'sign-svg' } = Astro.props;
+interface Props {
+  label?: string;
+  class?: string;
+}
+const { label = "Handwritten signature", class: className = "sign-svg" } =
+  Astro.props;
 ---
 
 <svg
