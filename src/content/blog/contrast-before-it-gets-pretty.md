@@ -5,7 +5,7 @@ pubDate: 2025-12-09
 category: Systems
 readingTime: 5 min read
 author: Robin Vale
-tags: ['accessibility', 'colour', 'design systems']
+tags: ["accessibility", "colour", "design systems"]
 image:
   src: /images/project-print.webp
   alt: An open printed brochure lying on a wooden surface beside a notebook

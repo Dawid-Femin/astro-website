@@ -4,7 +4,7 @@ icon: flag
 number: S/04
 excerpt: Bądź pierwszym wynikiem gdy ktoś w okolicy szuka Twoich usług — jeszcze przed płatnymi reklamami.
 description: Zakładanie i optymalizacja wizytówki Google Moja Firma. Pojawiaj się w Mapach Google i lokalnych wynikach wyszukiwania.
-tags: ['Google', 'Lokalne SEO', 'Mapy']
+tags: ["Google", "Lokalne SEO", "Mapy"]
 features:
   - Założenie i weryfikacja wizytówki Google Moja Firma
   - Pełna optymalizacja — opis, kategorie, godziny, zdjęcia

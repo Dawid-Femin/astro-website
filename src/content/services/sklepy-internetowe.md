@@ -4,7 +4,7 @@ icon: layers
 number: S/02
 excerpt: Sklep, który sprzedaje — z płatnościami, wysyłką i zarządzaniem produktami gotowym od pierwszego dnia.
 description: Wdrażamy sklepy internetowe oparte na WooCommerce i Shopify — z integracją płatności, systemów wysyłkowych i panelem zarządzania zamówieniami.
-tags: ['WooCommerce', 'Shopify', 'Integracje']
+tags: ["WooCommerce", "Shopify", "Integracje"]
 features:
   - Pełna konfiguracja płatności — Przelewy24, PayU, Stripe, BLIK
   - Integracje z firmami kurierskimi — InPost, DPD, DHL

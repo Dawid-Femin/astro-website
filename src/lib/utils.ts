@@ -2,7 +2,7 @@
 
 /** Resolve a site-relative path against the configured `site` origin. */
 export function absoluteUrl(path: string, site: URL | undefined): string {
-  const origin = site ?? new URL('http://localhost:4321');
+  const origin = site ?? new URL("http://localhost:4321");
   return new URL(path, origin).href;
 }
 
@@ -14,25 +14,26 @@ export function absoluteUrl(path: string, site: URL | undefined): string {
  */
 export function canonicalUrl(url: URL, site: URL | undefined): string {
   const origin = site ?? new URL(url.origin);
-  const pathname = url.pathname.endsWith('/') || url.pathname.includes('.')
-    ? url.pathname
-    : `${url.pathname}/`;
+  const pathname =
+    url.pathname.endsWith("/") || url.pathname.includes(".")
+      ? url.pathname
+      : `${url.pathname}/`;
   return new URL(pathname, origin).href;
 }
 
 /** e.g. `22 Jul 2026` */
-export function formatDate(date: Date, locale = 'en-GB'): string {
+export function formatDate(date: Date, locale = "en-GB"): string {
   return new Intl.DateTimeFormat(locale, {
-    day: '2-digit',
-    month: 'short',
-    year: 'numeric',
-    timeZone: 'UTC',
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
   }).format(date);
 }
 
 /** `2026-07-22`, for `<time datetime>` and structured data. */
 export function isoDate(date: Date): string {
-  return date.toISOString().split('T')[0]!;
+  return date.toISOString().split("T")[0]!;
 }
 
 /** Hide drafts in production but keep them visible while developing. */
@@ -42,5 +43,5 @@ export function isVisible(entry: { data: { draft?: boolean } }): boolean {
 
 /** Pads a number for the `S/01` style labels. */
 export function pad(n: number, width = 2): string {
-  return String(n).padStart(width, '0');
+  return String(n).padStart(width, "0");
 }

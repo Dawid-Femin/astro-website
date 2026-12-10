@@ -13,7 +13,11 @@ interface Errors {
 }
 
 export default function ContactForm() {
-  const [form, setForm] = useState<FormState>({ name: "", email: "", message: "" });
+  const [form, setForm] = useState<FormState>({
+    name: "",
+    email: "",
+    message: "",
+  });
   const [errors, setErrors] = useState<Errors>({});
   const [submitted, setSubmitted] = useState(false);
 
@@ -21,11 +25,14 @@ export default function ContactForm() {
     const e: Errors = {};
     if (!form.name.trim()) e.name = "Imię jest wymagane.";
     if (!form.email.includes("@")) e.email = "Podaj poprawny adres e-mail.";
-    if (form.message.trim().length < 10) e.message = "Wiadomość musi mieć co najmniej 10 znaków.";
+    if (form.message.trim().length < 10)
+      e.message = "Wiadomość musi mieć co najmniej 10 znaków.";
     return e;
   }
 
-  function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) {
+  function handleChange(
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+  ) {
     const { name, value } = e.target;
     setForm((prev) => ({ ...prev, [name]: value }));
     // Usuń błąd dla pola gdy użytkownik zaczyna pisać
@@ -46,14 +53,26 @@ export default function ContactForm() {
 
   if (submitted) {
     return (
-      <div style={{ padding: "1.5rem", background: "#f0fdf4", borderRadius: "0.5rem", color: "#166534" }}>
-        ✅ Dziękujemy, <strong>{form.name}</strong>! Twoja wiadomość została wysłana.
+      <div
+        style={{
+          padding: "1.5rem",
+          background: "#f0fdf4",
+          borderRadius: "0.5rem",
+          color: "#166534",
+        }}
+      >
+        ✅ Dziękujemy, <strong>{form.name}</strong>! Twoja wiadomość została
+        wysłana.
       </div>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "1rem" }} noValidate>
+    <form
+      onSubmit={handleSubmit}
+      style={{ display: "flex", flexDirection: "column", gap: "1rem" }}
+      noValidate
+    >
       <Field label="Imię" error={errors.name}>
         <input
           name="name"
@@ -118,7 +137,9 @@ function Field({
     <div style={{ display: "flex", flexDirection: "column", gap: "0.25rem" }}>
       <label style={{ fontWeight: 500, fontSize: "0.9rem" }}>{label}</label>
       {children}
-      {error && <span style={{ color: "#dc2626", fontSize: "0.8rem" }}>{error}</span>}
+      {error && (
+        <span style={{ color: "#dc2626", fontSize: "0.8rem" }}>{error}</span>
+      )}
     </div>
   );
 }

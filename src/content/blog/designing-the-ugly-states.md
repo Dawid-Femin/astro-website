@@ -5,7 +5,7 @@ pubDate: 2026-03-17
 category: Product
 readingTime: 7 min read
 author: Robin Vale
-tags: ['interface design', 'edge cases', 'specification']
+tags: ["interface design", "edge cases", "specification"]
 image:
   src: /images/project-site.webp
   alt: A laptop and open notebook on a wooden desk, photographed from above

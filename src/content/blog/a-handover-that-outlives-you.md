@@ -5,7 +5,7 @@ pubDate: 2026-02-04
 category: Practice
 readingTime: 6 min read
 author: Robin Vale
-tags: ['handover', 'documentation', 'design systems']
+tags: ["handover", "documentation", "design systems"]
 image:
   src: /images/reel-poster.webp
   alt: Two people reviewing notes and sketches at a studio table

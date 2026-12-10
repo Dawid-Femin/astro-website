@@ -1,7 +1,7 @@
 ---
 title: Brightsill console
 client: Brightsill
-year: '2026'
+year: "2026"
 category: Product
 excerpt: Rebuilt first-run — setup completion up 44%
 description: A first-run rebuild for a developer console, drawn from support tickets rather than a competitor teardown.
@@ -10,14 +10,14 @@ image:
   alt: A desk with a desktop display, laptop and tablet all showing the same interface layout
   width: 900
   height: 675
-services: ['Product discovery', 'Interface design', 'Design system']
-technologies: ['Figma', 'Design tokens', 'Storybook']
+services: ["Product discovery", "Interface design", "Design system"]
+technologies: ["Figma", "Design tokens", "Storybook"]
 results:
-  - value: '+44%'
+  - value: "+44%"
     label: Setup completion in the first session
-  - value: '−6 min'
+  - value: "−6 min"
     label: Median time to first successful deploy
-  - value: '38'
+  - value: "38"
     label: Components documented at handover
 featured: true
 order: 1

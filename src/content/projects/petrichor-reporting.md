@@ -1,19 +1,19 @@
 ---
 title: Petrichor reporting
 client: Petrichor
-year: '2024'
+year: "2024"
 category: Product
 excerpt: Four spreadsheets folded down into one screen
 description: A reporting interface that replaced the weekly spreadsheet ritual with a single screen people trusted.
 artwork: dashboard
-services: ['Interface design', 'Data visualisation', 'Specification']
-technologies: ['Figma', 'Chart specs', 'Accessible colour']
+services: ["Interface design", "Data visualisation", "Specification"]
+technologies: ["Figma", "Chart specs", "Accessible colour"]
 results:
-  - value: '4 → 1'
+  - value: "4 → 1"
     label: Spreadsheets replaced by one screen
-  - value: '3.5 hrs'
+  - value: "3.5 hrs"
     label: Saved per person, per week
-  - value: 'AA'
+  - value: "AA"
     label: Contrast on every chart series
 featured: true
 order: 4

@@ -4,7 +4,7 @@ icon: motion
 number: S/08
 excerpt: Dowiedz się co blokuje Twoją stronę — szybkość, SEO, UX i bezpieczeństwo w jednym raporcie.
 description: Kompleksowy audyt strony internetowej — analiza techniczna, SEO, użyteczności i bezpieczeństwa z listą konkretnych poprawek do wdrożenia.
-tags: ['Analiza', 'Raport', 'Optymalizacja']
+tags: ["Analiza", "Raport", "Optymalizacja"]
 features:
   - Audyt techniczny — szybkość, Core Web Vitals, błędy crawlerów
   - Analiza SEO — struktura, meta tagi, linki wewnętrzne, indeksacja

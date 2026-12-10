@@ -1,8 +1,8 @@
 ---
-import Icon from '../Icon.astro';
-import Button from '../Button.astro';
-import siteConfig from '~/config/site';
-import { hero } from '~/data/highlights';
+import Icon from "../Icon.astro";
+import Button from "../Button.astro";
+import siteConfig from "~/config/site";
+import { hero } from "~/data/highlights";
 ---
 
 <section class="wrap hero" aria-labelledby="hero-h">
@@ -10,10 +10,14 @@ import { hero } from '~/data/highlights';
     <div class="hero-l rev">
       <p class="hero-hi">{hero.greeting}</p>
       <h1 class="d1 hero-name" id="hero-h">
-        {hero.nameLines.map((line) => <em>{line}</em>)}
+        {hero.nameLines.map((line) => (
+          <em>{line}</em>
+        ))}
       </h1>
       <p class="hero-copy">{hero.intro}</p>
-      <Button href={hero.ctaHref} variant="lime">{hero.ctaLabel}</Button>
+      <Button href={hero.ctaHref} variant="lime">
+        {hero.ctaLabel}
+      </Button>
     </div>
 
     <div class="hero-card rev rev-d1">
@@ -27,13 +31,16 @@ import { hero } from '~/data/highlights';
           decoding="async"
         />
         <div class="hero-social">
-          {
-            siteConfig.social.map((s) => (
-              <a href={s.href} aria-label={s.label} rel="noopener noreferrer" target="_blank">
-                <Icon name={s.icon} class="ic-sm" />
-              </a>
-            ))
-          }
+          {siteConfig.social.map((s) => (
+            <a
+              href={s.href}
+              aria-label={s.label}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <Icon name={s.icon} class="ic-sm" />
+            </a>
+          ))}
         </div>
       </div>
       <p class="hero-avail">
@@ -44,22 +51,33 @@ import { hero } from '~/data/highlights';
 
     <div class="hero-right rev rev-d2">
       <p class="hero-role">
-        {hero.aside.roleLine[0]}<br />{hero.aside.roleLine[1]}
+        {hero.aside.roleLine[0]}
+        <br />
+        {hero.aside.roleLine[1]}
       </p>
       <h2 class="d2 hero-title2">
-        {hero.aside.title[0]}<br />{hero.aside.title[1]}
+        {hero.aside.title[0]}
+        <br />
+        {hero.aside.title[1]}
       </h2>
       <div class="hero-proof">
         <div class="stack" aria-hidden="true">
-          {
-            hero.aside.stack.map((src) => (
-              <img src={src} alt="" width="76" height="76" loading="lazy" decoding="async" />
-            ))
-          }
+          {hero.aside.stack.map((src) => (
+            <img
+              src={src}
+              alt=""
+              width="76"
+              height="76"
+              loading="lazy"
+              decoding="async"
+            />
+          ))}
           <span class="stack-more">{hero.aside.stackBadge}</span>
         </div>
       </div>
-      <p class="hero-kpi">{hero.aside.kpi} <span>{hero.aside.kpiLabel}</span></p>
+      <p class="hero-kpi">
+        {hero.aside.kpi} <span>{hero.aside.kpiLabel}</span>
+      </p>
       <p class="hero-note">{hero.aside.note}</p>
     </div>
   </div>

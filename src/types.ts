@@ -8,35 +8,35 @@
 
 /** Keys of the icons defined in `src/components/icons/IconSprite.astro`. */
 export type IconName =
-  | 'arrow'
-  | 'asterisk'
-  | 'behance'
-  | 'chart'
-  | 'check'
-  | 'close'
-  | 'code'
-  | 'device'
-  | 'dribbble'
-  | 'facebook'
-  | 'flag'
-  | 'grid'
-  | 'instagram'
-  | 'layers'
-  | 'linkedin'
-  | 'logo'
-  | 'mail'
-  | 'menu'
-  | 'motion'
-  | 'pen'
-  | 'phone'
-  | 'pin'
-  | 'play'
-  | 'plus'
-  | 'quote'
-  | 'spark'
-  | 'star'
-  | 'type'
-  | 'up';
+  | "arrow"
+  | "asterisk"
+  | "behance"
+  | "chart"
+  | "check"
+  | "close"
+  | "code"
+  | "device"
+  | "dribbble"
+  | "facebook"
+  | "flag"
+  | "grid"
+  | "instagram"
+  | "layers"
+  | "linkedin"
+  | "logo"
+  | "mail"
+  | "menu"
+  | "motion"
+  | "pen"
+  | "phone"
+  | "pin"
+  | "play"
+  | "plus"
+  | "quote"
+  | "spark"
+  | "star"
+  | "type"
+  | "up";
 
 export interface NavItem {
   /** Visible link text. */

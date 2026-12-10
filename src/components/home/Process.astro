@@ -1,6 +1,6 @@
 ---
-import SectionHeading from '../SectionHeading.astro';
-import { process, processHeading } from '~/data/process';
+import SectionHeading from "../SectionHeading.astro";
+import { process, processHeading } from "~/data/process";
 ---
 
 <section class="wrap sec sec-top" id="process" aria-labelledby="proc-h">
@@ -13,15 +13,13 @@ import { process, processHeading } from '~/data/process';
   />
 
   <div class="proc">
-    {
-      process.map((step, i) => (
-        <div class:list={['proc-step', 'rev', i > 0 && `rev-d${i}`]}>
-          <b>{step.stage}</b>
-          <h3>{step.title}</h3>
-          <p>{step.body}</p>
-          <em>{step.timing}</em>
-        </div>
-      ))
-    }
+    {process.map((step, i) => (
+      <div class:list={["proc-step", "rev", i > 0 && `rev-d${i}`]}>
+        <b>{step.stage}</b>
+        <h3>{step.title}</h3>
+        <p>{step.body}</p>
+        <em>{step.timing}</em>
+      </div>
+    ))}
   </div>
 </section>

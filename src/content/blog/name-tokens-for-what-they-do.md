@@ -5,7 +5,7 @@ pubDate: 2026-06-09
 category: Systems
 readingTime: 9 min read
 author: Robin Vale
-tags: ['design systems', 'design tokens', 'naming']
+tags: ["design systems", "design tokens", "naming"]
 featured: true
 image:
   src: /images/journal-02.webp
@@ -77,11 +77,11 @@ role tokens that reference it.
 :root {
   /* Layer 1 — the palette. Nothing outside this file may use these. */
   --palette-lime-400: #c8f14d;
-  --palette-ink-900:  #101110;
+  --palette-ink-900: #101110;
 
   /* Layer 2 — roles. This is the only layer components may touch. */
   --accent-action: var(--palette-lime-400);
-  --text-loud:     var(--palette-ink-900);
+  --text-loud: var(--palette-ink-900);
 }
 ```
 

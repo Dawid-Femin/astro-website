@@ -4,7 +4,7 @@ icon: grid
 number: S/01
 excerpt: Strona, która wygląda profesjonalnie, ładuje się błyskawicznie i zamienia odwiedzających w klientów.
 description: Projektujemy i wdrażamy strony internetowe dla firm — od prostych wizytówek po rozbudowane serwisy z systemem zarządzania treścią.
-tags: ['Projekt', 'Wdrożenie', 'CMS']
+tags: ["Projekt", "Wdrożenie", "CMS"]
 features:
   - Indywidualny projekt graficzny dopasowany do branży i grupy docelowej
   - Responsywność — strona działa perfekcyjnie na telefonie, tablecie i komputerze

@@ -4,7 +4,7 @@ icon: code
 number: S/06
 excerpt: Systemy CRM, panele dla klientów, konfiguratoryproduktów — narzędzia skrojone pod Twój biznes.
 description: Projektowanie i wdrażanie dedykowanych aplikacji internetowych w React i Node.js — systemy zarządzania, panele klienta i narzędzia biznesowe.
-tags: ['React', 'API', 'Dashboard']
+tags: ["React", "API", "Dashboard"]
 features:
   - Aplikacje skrojone pod konkretny proces biznesowy
   - Interfejsy intuicyjne nawet dla nietechnicznych użytkowników

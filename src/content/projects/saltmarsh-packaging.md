@@ -1,7 +1,7 @@
 ---
 title: Saltmarsh packaging
 client: Saltmarsh
-year: '2024'
+year: "2024"
 category: Brand
 excerpt: A print system that held through five product launches
 description: A modular packaging system built so new products could launch without a designer redrawing the layout.
@@ -10,14 +10,14 @@ image:
   alt: An open printed brochure lying on a wooden surface beside a notebook
   width: 900
   height: 675
-services: ['Art direction', 'Packaging system', 'Print specification']
-technologies: ['Grid system', 'Spot colour', 'Print-ready templates']
+services: ["Art direction", "Packaging system", "Print specification"]
+technologies: ["Grid system", "Spot colour", "Print-ready templates"]
 results:
-  - value: '5'
+  - value: "5"
     label: Product launches on the same system
-  - value: '2 hrs'
+  - value: "2 hrs"
     label: To lay out a new pack from the template
-  - value: '1'
+  - value: "1"
     label: Spot colour across the whole range
 featured: true
 order: 5

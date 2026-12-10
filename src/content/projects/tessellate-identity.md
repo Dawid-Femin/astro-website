@@ -1,19 +1,19 @@
 ---
 title: Tessellate identity
 client: Tessellate
-year: '2025'
+year: "2025"
 category: Brand
 excerpt: A mark, a type scale and rules that fit on four pages
 description: An identity for a small analytics company, scoped so a team with no designer could actually maintain it.
 artwork: identity
-services: ['Identity', 'Typography', 'Guidelines']
-technologies: ['Variable type', 'Colour tokens', 'Asset kit']
+services: ["Identity", "Typography", "Guidelines"]
+technologies: ["Variable type", "Colour tokens", "Asset kit"]
 results:
-  - value: '4'
+  - value: "4"
     label: Pages in the finished guideline
-  - value: '1 day'
+  - value: "1 day"
     label: To roll the mark across every surface
-  - value: '0'
+  - value: "0"
     label: Follow-up design requests in six months
 featured: true
 order: 2
