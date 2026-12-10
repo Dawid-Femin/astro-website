@@ -1,7 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
-import react from "@astrojs/react";
 import partytown from "@astrojs/partytown";
 
 /**
@@ -22,7 +21,7 @@ export default defineConfig({
 
   compressHTML: true,
 
-  integrations: [sitemap(), react(), partytown()],
+  integrations: [sitemap(), partytown()],
 
   prefetch: {
     prefetchAll: true,
