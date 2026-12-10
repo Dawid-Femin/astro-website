@@ -7,14 +7,14 @@ import Cta from "~/components/home/Cta.astro";
 import siteConfig from "~/config/site";
 import { getCollection } from "astro:content";
 import { isVisible } from "~/lib/utils";
-import { graph, breadcrumbSchema, personSchema } from "~/lib/jsonld";
+import { graph, breadcrumbSchema, localBusinessSchema } from "~/lib/jsonld";
 
 const services = (await getCollection("services"))
   .filter(isVisible)
   .sort((a, b) => a.data.order - b.data.order);
 
 const jsonLd = graph([
-  personSchema(siteConfig),
+  localBusinessSchema(siteConfig),
   breadcrumbSchema([
     { name: "Strona główna", url: `${siteConfig.url}/` },
     { name: "Usługi", url: `${siteConfig.url}/services/` },

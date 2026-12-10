@@ -78,6 +78,14 @@ export interface SiteConfig {
   locale: string;
   /** `theme-color` meta value. */
   themeColor: string;
+  /** Postal address, used for the `ProfessionalService` structured data. */
+  address: {
+    street: string;
+    postalCode: string;
+    city: string;
+    /** ISO 3166-1 alpha-2 country code. */
+    country: string;
+  };
   contact: {
     email: string;
     phone: string;

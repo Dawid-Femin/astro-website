@@ -5,14 +5,14 @@ import Cta from "~/components/home/Cta.astro";
 import siteConfig from "~/config/site";
 import { getCollection } from "astro:content";
 import { isVisible } from "~/lib/utils";
-import { graph, breadcrumbSchema, personSchema } from "~/lib/jsonld";
+import { graph, breadcrumbSchema, localBusinessSchema } from "~/lib/jsonld";
 
 const posts = (await getCollection("blog"))
   .filter(isVisible)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const jsonLd = graph([
-  personSchema(siteConfig),
+  localBusinessSchema(siteConfig),
   breadcrumbSchema([
     { name: "Strona główna", url: `${siteConfig.url}/` },
     { name: "Blog", url: `${siteConfig.url}/journal/` },

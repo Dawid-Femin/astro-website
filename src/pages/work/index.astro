@@ -5,7 +5,7 @@ import Cta from "~/components/home/Cta.astro";
 import siteConfig from "~/config/site";
 import { getCollection } from "astro:content";
 import { isVisible } from "~/lib/utils";
-import { graph, breadcrumbSchema, personSchema } from "~/lib/jsonld";
+import { graph, breadcrumbSchema, localBusinessSchema } from "~/lib/jsonld";
 
 const projects = (await getCollection("projects"))
   .filter(isVisible)
@@ -15,7 +15,7 @@ const projects = (await getCollection("projects"))
 const categories = [...new Set(projects.map((p) => p.data.category))].sort();
 
 const jsonLd = graph([
-  personSchema(siteConfig),
+  localBusinessSchema(siteConfig),
   breadcrumbSchema([
     { name: "Strona główna", url: `${siteConfig.url}/` },
     { name: "Realizacje", url: `${siteConfig.url}/work/` },

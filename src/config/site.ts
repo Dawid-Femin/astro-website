@@ -20,6 +20,13 @@ export const siteConfig: SiteConfig = {
   locale: "pl",
   themeColor: "#c8f14d",
 
+  address: {
+    street: "ul. Podwiślocze 27",
+    postalCode: "35-309",
+    city: "Rzeszów",
+    country: "PL",
+  },
+
   contact: {
     email: "contact@netcraftstudio.com",
     phone: "+48 732 010 805",
