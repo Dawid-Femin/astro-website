@@ -1,7 +1,7 @@
 {
-  "name": "SWP Freelancer Portfolio",
-  "short_name": "SWP Portfolio",
-  "description": "A fast, accessible Astro portfolio theme for freelance art directors, designers and small studios.",
+  "name": "Netcraft Studio",
+  "short_name": "Netcraft",
+  "description": "Netcraft Studio — strony internetowe, sklepy online, SEO i wizytówki Google dla firm.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
