@@ -1,4 +1,3 @@
-import heroPortrait from "~/assets/images/hero-portrait.webp";
 import avatar01 from "~/assets/images/avatar-01.webp";
 import avatar02 from "~/assets/images/avatar-02.webp";
 import avatar03 from "~/assets/images/avatar-03.webp";
@@ -13,10 +12,6 @@ export const hero = {
     "Tworzymy strony internetowe, sklepy online i wizytówki Google dla firm, które chcą być widoczne w sieci i zdobywać klientów.",
   ctaLabel: "Porozmawiajmy",
   ctaHref: "/contact/",
-  photo: {
-    src: heroPortrait,
-    alt: "Dawid Femin, założyciel Netcraft Studio",
-  },
   aside: {
     roleLine: ["Agencja kreatywna", "Strony · Sklepy · SEO"],
     title: ["Web", "Design"],

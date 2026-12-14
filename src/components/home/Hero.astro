@@ -4,6 +4,10 @@ import Icon from "../Icon.astro";
 import Button from "../Button.astro";
 import siteConfig from "~/config/site";
 import { hero } from "~/data/highlights";
+import tileStrona from "~/assets/images/hero-tile-strona.jpeg";
+import tileSklep from "~/assets/images/hero-tile-sklep.jpeg";
+import tileWizytowka from "~/assets/images/hero-tile-wizytowka.jpeg";
+import tileAplikacja from "~/assets/images/hero-tile-aplikacja.jpeg";
 ---
 
 <section class="wrap hero" aria-labelledby="hero-h">
@@ -23,12 +27,32 @@ import { hero } from "~/data/highlights";
 
     <div class="hero-card rev rev-d1">
       <div class="hero-photo">
-        <Image
-          src={hero.photo.src}
-          alt={hero.photo.alt}
-          fetchpriority="high"
-          decoding="async"
-        />
+        <div class="hero-tiles">
+          <Image
+            src={tileStrona}
+            alt="Makieta strony internetowej na ekranie laptopa"
+            class="tile"
+            format="webp"
+          />
+          <Image
+            src={tileSklep}
+            alt="Makieta sklepu internetowego na ekranie laptopa"
+            class="tile"
+            format="webp"
+          />
+          <Image
+            src={tileWizytowka}
+            alt="Makieta wizytówki lokalnej firmy na ekranie telefonu"
+            class="tile"
+            format="webp"
+          />
+          <Image
+            src={tileAplikacja}
+            alt="Makieta aplikacji mobilnej na ekranie telefonu"
+            class="tile"
+            format="webp"
+          />
+        </div>
         <div class="hero-social">
           {siteConfig.social.map((s) => (
             <a
