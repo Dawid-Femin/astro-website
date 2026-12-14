@@ -2,6 +2,7 @@
   "name": "astro-website",
   "type": "module",
   "version": "0.0.1",
+  "packageManager": "pnpm@10.20.0",
   "engines": {
     "node": ">=26.0.0"
   },
