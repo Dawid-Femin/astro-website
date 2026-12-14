@@ -27,7 +27,7 @@ export const collaborate = {
   eyebrow: "Współpraca",
   title: "Większość projektów trafia do nas bez gotowej wizji — i o to chodzi.",
   body: "Powiedz nam czym się zajmujesz i co chcesz osiągnąć. My zaproponujemy rozwiązanie, zanim padnie jakiekolwiek pytanie o budżet. Jeśli nie będziemy właściwym wyborem, powiemy Ci wprost.",
-  badge: "Działamy od 2020",
+  badge: "Zawsze w kontakcie",
   ctaLabel: "Napisz do nas",
   ctaHref: "/contact/",
   images: [
